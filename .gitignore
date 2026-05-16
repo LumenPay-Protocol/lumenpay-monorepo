@@ -1,0 +1,25 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# build outputs
+dist
+.next
+out
+
+# Rust
+target
+Cargo.lock
+
+# env
+.env
+.env.local
+.env*.local
+
+# turbo
+.turbo
+
+# misc
+.DS_Store
+*.log
